@@ -1,4 +1,4 @@
-# Quickstart guide
+### Quickstart guide
 1. Clone repository.
 2. We utilize Yarn in this project, so if you have not installed it do that. [Click here to see how to install Yarn.](https://yarnpkg.com/getting-started/install)
 3. Run `yarn` in the project root folder to install all dependencies.
