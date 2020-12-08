@@ -1,4 +1,4 @@
-Dev conventions
+Dev Conventions
 - Folder naming: Lower camelCase
 - Components naming: Upper CamelCase
 - branching naming: kebab-case
