@@ -8,8 +8,8 @@
 - Merging is done by the author of the PR
 - Branch naming: kebab-case
 - Two types of branches:
-    - Feature: All additions and improvements to the code base, except critical bug fixes. Naming: `feature/feature-description`
-    - Bug: Critical bug fixes only, naming `bug/bug-description`
+    - `feature/feature-description`: All additions and improvements to the code base, except critical bug fixes.
+    - `bug/bug-description`: Critical bug fixes only.
 
 ### Styling
 - Common styles defined in `theme` folder. Example of usage see MapScreen.
