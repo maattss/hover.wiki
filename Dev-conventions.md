@@ -11,8 +11,8 @@
     - Bug: Critical bug fixes only, naming `bug/bug-description`
 
 ### Styling
-- Avoid inline styling, use style sheets.
-- Use relative positioning instead of fixed (whenever possible).
-- Create separate files for styling in the same folder as the main component file.
+- Common styles defined in styles folder
+- Create stylesheets in same file as component
+- Avoid inline styling
 - Icons: ?
 - UI library: ?
