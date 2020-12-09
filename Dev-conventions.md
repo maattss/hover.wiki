@@ -5,6 +5,7 @@
 ### Workflow
 - Always update [Trello board](https://trello.com/b/AGcLueQi/masteroppgave) and push changes to your branch regularly when you are working so others can follow your work.
 - All PR's goes directly to the `main` branch.
+- Merging is done by the author of the PR
 - Branch naming: kebab-case
 - Two types of branches:
     - Feature: All additions and improvements to the code base, except critical bug fixes. Naming: `feature/feature-description`
