@@ -12,8 +12,29 @@
     - Bug: Critical bug fixes only, naming `bug/bug-description`
 
 ### Styling
-- Common styles defined in styles folder
+- Common styles defined in `theme` folder. Example of usage see MapScreen.
 - Create stylesheets in same file as component
 - Avoid inline styling
-- Icons: ?
-- UI library: ?
+- Icons: TBD
+
+### File structure
+```bash
+├── assets
+│   ├── fonts
+│   ├── images
+├── components
+│   ├── ExampleComponent.tsx
+├── screens
+│   ├── auth
+│   │   ├── LoginScreen.tsx
+│   │   ├── SignUpScreen.tsx
+│   ├── notFound
+│   │   ├── NotFoundScreen.tsx
+│   ├── exampleScreen1
+│   │   ├── ExampleScreen1.tsx
+│   ├── exampleScreen2
+│   │   ├── ExampleScreen2.tsx
+├── theme
+│   ├── ThemeProvider.tsx
+└── App.tsx (entry point)
+```
