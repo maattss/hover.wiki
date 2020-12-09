@@ -36,5 +36,8 @@
 │   │   ├── ExampleScreen2.tsx
 ├── theme
 │   ├── ThemeProvider.tsx
+├── navigation
+│   ├── Index.tsx
+│   ├── BottomTabNavigator.tsx
 └── App.tsx (entry point)
 ```
