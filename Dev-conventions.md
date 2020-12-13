@@ -1,21 +1,22 @@
 ### Naming
 - Folder naming: Lower camelCase, e.g. `notFound`
-- Components folder and components naming: Upper CamelCase, e.g. `NotFoundScreen`
+- Components naming: Upper CamelCase, e.g. `NotFoundScreen`
 
 ### Workflow
 - Always update [Trello board](https://trello.com/b/AGcLueQi/masteroppgave) and push changes to your branch regularly when you are working so others can follow your work.
 - All PR's goes directly to the `main` branch.
-- Merging is done by the author of the PR
-- Branch naming: kebab-case
+- Merging is done by the author of the PR.
 - Two types of branches:
     - `feature/feature-description`: All additions and improvements to the code base, except critical bug fixes.
     - `bug/bug-description`: Critical bug fixes only.
+- Branch naming: kebab-case
 
 ### Styling
-- Common styles defined in `theme` folder. Example of usage see MapScreen.
-- Create stylesheets in same file as component
-- Avoid inline styling
-- Icons: TBD
+- Common styles defined in `theme` folder. Example of usage see MapScreen component.
+- Use common style conventions, colors, spacing etc. See definitions in the `styles` folder.
+- Create stylesheets in same file as the component.
+- Avoid inline styling.
+- Use [Expo Icons library](https://icons.expo.fyi/) for icons. Preferably from the icon family, TBD.
 
 ### File structure
 ```bash
