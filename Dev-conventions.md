@@ -14,7 +14,7 @@
 ### Styling
 - Common styles defined in `theme` folder. Example of usage see MapScreen component.
 - Use common style conventions, colors, spacing etc. See definitions in the `styles` folder.
-- Create stylesheets in same file as the component.
+- Create stylesheets in same file as the component, at the end!
 - Avoid inline styling.
 - Use [Expo Icons library](https://icons.expo.fyi/) for icons. Preferably from the icon family, TBD.
 
