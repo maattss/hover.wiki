@@ -3,7 +3,8 @@
 - Components naming: Upper CamelCase, e.g. `NotFoundScreen`
 
 ### Code conventions
-- ES& syntax is preferred e.g. write `const ExampleFunction:React.FC = (parameter: string) => {}` instead of `function ExampleFunction(parameter:string) {}`.
+- ES6 syntax is preferred e.g. `const ExampleFunction:React.FC = (parameter: string) => {}` 
+instead of `function ExampleFunction(parameter:string) {}`.
 
 ### Workflow
 - Always update [Trello board](https://trello.com/b/AGcLueQi/masteroppgave) and push changes to your branch regularly when you are working so others can follow your work.
