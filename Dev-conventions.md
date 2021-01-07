@@ -20,7 +20,7 @@ instead of `function ExampleFunction(parameter:string) {}`.
 - Use common style conventions, colors, spacing etc. See definitions in the `styles` folder.
 - Create stylesheets in same file as the component, at the end!
 - Avoid inline styling.
-- Use [Expo Icons library](https://icons.expo.fyi/) for icons. Preferably from the icon family, TBD.
+- Use [Expo Icons library](https://icons.expo.fyi/) and FontAwesome 5 for icons.
 
 ### File structure
 ```bash
