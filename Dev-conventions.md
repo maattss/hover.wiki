@@ -40,9 +40,10 @@ instead of `function ExampleFunction(parameter:string) {}`.
 │   ├── exampleScreen2
 │   │   ├── ExampleScreen2.tsx
 ├── theme
-│   ├── ThemeProvider.tsx
+│   ├── buttons.ts
+│   ├── colors.ts
 ├── navigation
-│   ├── Index.tsx
+│   ├── index.tsx
 │   ├── BottomTabNavigator.tsx
 └── App.tsx (entry point)
 ```
