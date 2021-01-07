@@ -16,7 +16,7 @@ instead of `function ExampleFunction(parameter:string) {}`.
 - Branch naming: kebab-case
 
 ### Styling
-- Common styles defined in `theme` folder. Example of usage see MapScreen component.
+- Common styles defined in `theme` folder. Styling conventions is inspired by [this guide](https://thoughtbot.com/blog/structure-for-styling-in-react-native).
 - Use common style conventions, colors, spacing etc. See definitions in the `styles` folder.
 - Create stylesheets in same file as the component, at the end!
 - Avoid inline styling.
