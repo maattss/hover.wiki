@@ -4,7 +4,7 @@ React Navigation's **Stack** navigator provides a way for your app to transition
 Hover's Navigation structure uses multiple Navigators, such as the **Stack** Navigators, **BottomTab** Navigators, and **TopBar** Navigators.
 A navigation component needs at least one child component that is either a Screen or another Navigator, however, leaf children must be a Screen.
 
-![Navigation flow in Hover](https://imgur.com/7WdSXHX)
+![Navigation flow in Hover](https://i.imgur.com/7WdSXHX.png)
 
 The model illustrates the navigation structure in Hover (from January 8th).
 
