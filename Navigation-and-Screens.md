@@ -13,8 +13,8 @@ if authenticated the Tab Navigator is rendered.
 
 ## Adding New Screens
 
-here is an Example of how to create a new settings Screen.
-1. Create ExampleSettingsScreens.tsx in screens/ 
+Here is an example of how to create a new settings Screen.
+1. Create screens/ExampleSettingsScreens.tsx. This is where your views and visible components should go.
 2. Then you need to add the screen to the SettingsNavigationStackParamList in types/navigationTypes.ts
 
 ```
@@ -26,7 +26,7 @@ export type SettingsNavigationStackParamList = {
 };
 ```
 
-3. in navigation/FeedNavigator.tsx add the Screen in the FeedStack
+3. in navigation/FeedNavigator.tsx add the Screen in the FeedStack.
 
 ```
     <FeedStack.Navigator>
@@ -34,7 +34,7 @@ export type SettingsNavigationStackParamList = {
       <FeedStack.Screen name="Example Setting" component={ExampleSettingScreen} />
     </FeedStack.Navigator>
 ```
-4. To be able to navigate to the screen we need to make it available through a button, a menu, or an icon. For the Screens related to settings we need to add an Item to the SettingMenu in SettingsMenuScreen.tsx
+4. To be able to navigate to the screen we need to make it available through a button, a menu, or an icon. For the Screens related to settings we need to add an Item to the SettingMenu in SettingsMenuScreen.tsx.
 
 ```
 const SettingMenu: Item[] = [
