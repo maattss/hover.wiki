@@ -5,7 +5,6 @@
 ### Code conventions
 - ES6 syntax is preferred e.g. `const ExampleFunction:React.FC = (parameter: string) => {}` 
 instead of `function ExampleFunction(parameter:string) {}`
-- Do not use absolute paths (e.g. `../../components/SnackBar`). Use relative paths instead (e.g. `components/SnackBar`). File is resolved by the TypeScript compiler using `baseUrl` option ;)
 
 ### Workflow
 - Always update [Trello board](https://trello.com/b/AGcLueQi/masteroppgave) and push changes to your branch regularly when you are working so others can follow your work.
