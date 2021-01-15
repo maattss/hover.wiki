@@ -21,6 +21,7 @@ instead of `function ExampleFunction(parameter:string) {}`
 - Create stylesheets in same file as the component, at the end!
 - Avoid inline styling.
 - Use [Expo Icons library](https://icons.expo.fyi/) and FontAwesome 5 for icons.
+- Theme is based on GitHub's design system [Primer](https://primer.style) with some custom modifications. Please use this if you want to modify colors/styling.
 
 ### File structure
 ```bash
