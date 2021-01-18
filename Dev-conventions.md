@@ -23,6 +23,9 @@ instead of `function ExampleFunction(parameter:string) {}`
 - Create stylesheets in same file as the component, at the end!
 - Avoid inline styling.
 
+### GraphQL type generation
+Types corresponding the API data can be generate by issuing the command `ADMIN_SECRET=xxxxx yarn generate`. Note: Replace xxxxx with the admin secret (found [here](https://cloud.hasura.io/projects)). More information and customization possibilities are found in the [Hasura documentation](https://hasura.io/learn/graphql/typescript-react-apollo/codegen).
+
 ### File structure
 ```bash
 ├── assets
