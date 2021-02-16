@@ -1,15 +1,1 @@
-Download the schema file
-> gq https://hover-server.herokuapp.com/v1/graphql --header "X-Hasura-Admin-Secret: ADMIN_SECRET" --introspect > schema.graphql
-
-Then generate
-> npm run generate
-
-## Testing and Deployment  
-
-Check that your code runs 
-> npm run serve
-
-The command wil serve all functions locally, and each can be tested using tool such as Postman.
-
-When the functions are ready for deployment
-> npm run deploy
+Types corresponding the API data can be generate by issuing the command `ADMIN_SECRET=xxxxx yarn generate`. Note: Replace xxxxx with the admin secret for the project (found [here](https://dashboard.heroku.com/apps/hover-server/settings)). Also if you are on Windows, the command is slightly different (see docs). More information of this topic are found in the [Hasura documentation](https://hasura.io/learn/graphql/typescript-react-apollo/codegen).
