@@ -1,5 +1,3 @@
-## Generate graphql types
-
 Download the schema file
 > gq https://hover-server.herokuapp.com/v1/graphql --header "X-Hasura-Admin-Secret: ADMIN_SECRET" --introspect > schema.graphql
 
