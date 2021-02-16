@@ -1,14 +1,11 @@
 # Navigation and Screens
 React Navigation's **Stack** navigator provides a way for your app to transition between screens and manage navigation history. If your app uses only one stack navigator then it is conceptually similar to how a web browser handles navigation state - your app pushes and pops items from the navigation stack as users interact with it, and this results in the user seeing different screens (see more in [RN Navigation Docs](https://reactnavigation.org/docs/)).
 
-Hover's Navigation structure uses multiple Navigators, such as the **Stack** Navigators, **BottomTab** Navigators, and **TopBar** Navigators.
-A navigation component needs at least one child component that is either a Screen or another Navigator, however, leaf children must be a Screen.
+- Hover's Navigation structure uses multiple Navigators, such as the **Stack** Navigators, **BottomTab** Navigators, and **TopBar** Navigators.
 
-![Navigation flow in Hover](https://i.imgur.com/7WdSXHX.png)
+- A navigation component needs at least one child component that is either a Screen or another Navigator, however, leaf children must be a Screen.
 
-The model illustrates the navigation structure in Hover (from January 8th).
-
-The Root element manages the states between unauthenticated users and authenticated users.
+- The Root element manages the states between unauthenticated users and authenticated users.
 if authenticated the Tab Navigator is rendered. 
 
 ## Adding New Screens
