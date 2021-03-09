@@ -1,6 +1,6 @@
 ## Firebase-tools
  
-- To test, develop and manage Firebase functions you need to install `firebase-tools` on your device: ``
+- To test, develop and manage Firebase functions you need to install `firebase-tools` on your device: 
 
 ```
 npm install -g firebase-tools
