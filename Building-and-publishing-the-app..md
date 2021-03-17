@@ -1,10 +1,25 @@
+# iOS
+## First time
+Refer to the guide in Expo's documentation: [Building Standalone Apps](https://docs.expo.io/distribution/building-standalone-apps).
+
+Short version:
+- Run expo `build:ios`. Expo CLI will handle all credentials, signing, and certificate for you🎉
+- Download the `.ipa` file from Expo
+- Use Transporter or `expo upload:ios` to upload the app to [App Store Connect](https://appstoreconnect.apple.com).
+
+## Updating the app
+For the most part, when you want to update your app, just run `expo publish` again from Expo CLI. Your users will download the new JS the next time they open the app. To ensure your users have a seamless experience downloading JS updates, you may want to enable background JS downloads. However, there are a couple reasons why you might want to rebuild and resubmit the native binaries:
+- If you want to change native metadata like the app's name or icon
+- If you upgrade to a newer SDK version of your app (which requires new native code)
+
+If you need to do this you will need to update your app's versionCode and buildNumber in `app.json`. Then you need to build and resubmit the app to App Store Connect as described in **'First time'** above.
 
 # Android
 ## Minor changes
 If the app includes **minor changes**, you only need to publish a new version. 
 1. Increment the expo.version in `app.json`
 2. Run `expo publish`
-3. Verify that the new version was published in [Google Play Console] (https://play.google.com/console/developers/6086951213569056175/app/4976364768801128832/app-dashboard?timespan=thirtyDays&showKpiMenu=null).
+3. Verify that the new version was published in [Google Play Console] (https://play.google.com/console/developers/6086951213569056175/app/4976364768801128832/app-dashboard).
 
 ## Major changes
 If the app includes **major changes**, you need to build the app again. 
