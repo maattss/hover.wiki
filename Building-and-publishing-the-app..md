@@ -22,4 +22,4 @@ When the build is finished you need to upload the new build to Google Play Store
 0. You also need the Google Service Account key. Download this [Here](https://console.cloud.google.com/iam-admin/serviceaccounts?project=hover-game) (Google Cloud Platform > Console > Hover-game > IAM & Admins > Service Accounts > In the list download the key  for **hover-game@appspot.gserviceaccount.com**).
 
 1. Run `expo upload:android`. When asked what build you would like to submit choose **The latest build from Expo servers**. 
-2. When the build is uploaded, to the internal testing program(you should test it), and when you are ready find the new release and **Copy the track to Production**.  Then Google will review your new submission and hopefully approve it.
+2. When the build is uploaded, to the internal testing program (you should test it), and when you are ready find the new release and **Copy the track to Production**.  Then Google will review your new submission and hopefully approve it.
