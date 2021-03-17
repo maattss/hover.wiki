@@ -10,7 +10,7 @@ If the app includes **minor changes**, you only need to publish a new version.
 If the app includes **major changes**, you need to build the app again. 
 
 ### Build
-0. To build the app correctly with push notifications you will need the `google-serivice.json` file referred to in `app.json`. This can be downloaded [here] (https://console.firebase.google.com/project/hover-game/settings/general/android:com.hoverapp.hover)
+0. To build the app correctly with push notifications you will need the `google-service.json` file referred to in `app.json`. This can be downloaded [here] (https://console.firebase.google.com/project/hover-game/settings/general/android:com.hoverapp.hover)
 
 1. You have to increment expo.android.versionCode in `app.json`
 2. Run `expo build:android` and choose 'app-bundle'.
