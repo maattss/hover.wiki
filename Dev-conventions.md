@@ -12,7 +12,7 @@ instead of `function ExampleFunction(parameter:string) {}`
 - Merging is done by the author of the PR.
 - Two types of branches:
     - `feature/feature-description`: All additions and improvements to the code base, except critical bug fixes.
-    - `bug/bug-description`: Critical bug fixes only.
+    - `fix/bug-description`: Critical bug fixes only.
 - Branch naming: kebab-case
 
 ### Styling
